@@ -85,8 +85,12 @@ published. Ask what to change. Make changes until they're happy.
 Ask: "Ready to publish your page? It will be live on the internet with its own link." Wait
 for a clear yes.
 
-1. Check they're logged in: `npx -y netlify-cli status`. If not: `npx -y netlify-cli login`.
-   A browser opens; **they** log in and click Authorize. Never type their password.
+1. Check they're logged in: `npx -y netlify-cli status` (the first run downloads Netlify's
+   publishing tool; say it takes a minute). If not logged in, ask whether they have a free
+   Netlify account. No account: open `https://app.netlify.com/signup` in their browser (Mac:
+   `open <url>`; Windows: `start <url>`), and they sign up with their email or Google (no card
+   needed) and tell you when they're in. Then run `npx -y netlify-cli login`. A browser opens;
+   **they** log in and click Authorize. Never type their password.
 2. First publish, inside the `website` folder:
    `npx -y netlify-cli deploy --site-name <business-name-in-lowercase-with-dashes> --dir . --prod`
    If the name is taken, add `-ph` or `-2`, or ask them for another. Later publishes:

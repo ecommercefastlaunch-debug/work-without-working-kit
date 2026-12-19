@@ -18,6 +18,13 @@ Set me up with the Sales Page Builder from https://github.com/ecommercefastlaunc
 About 5 to 10 minutes. You sign up for a free Netlify account and click Authorize yourself;
 Claude never types your password.
 
+**Skills only** (no accounts yet, about 1 minute). The masterclass pre-work uses this one; the
+free Netlify account is made later, when you publish your first page:
+
+```
+Add my Sales Page Builder skills from https://github.com/ecommercefastlaunch-debug/work-without-working-kit. Read kits/04-sales-page-builder/SKILLS.md and install them for me.
+```
+
 ## What it installs
 
 | Skill | What it does |
