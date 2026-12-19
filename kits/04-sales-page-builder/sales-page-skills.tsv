@@ -1,0 +1,3 @@
+category	name	what it does	repo	path
+Build	sales-website	Builds your one-page sales website with an inquiry form, and publishes it on Netlify after your yes	kit	kits/04-sales-page-builder/skills/sales-website
+Design	frontend-design	Makes the page look designed, not like a template (by Anthropic)	anthropics/skills	skills/frontend-design
